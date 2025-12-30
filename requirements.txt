@@ -1,0 +1,13 @@
+mnemonic==0.20
+bitcoinlib>=0.7.6
+web3>=6.0.0
+eth-account>=0.9.0
+solders>=0.18.0
+solana>=0.30.0
+requests>=2.31.0
+aiohttp>=3.9.0
+colorama>=0.4.6
+tqdm>=4.66.0
+base58>=2.1.0
+ecdsa>=0.18.0
+
